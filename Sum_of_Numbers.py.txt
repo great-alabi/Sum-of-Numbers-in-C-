@@ -1,0 +1,11 @@
+
+
+def solveMeFirst(num1,num2):
+    return num1 + num2
+	# Hint: Type return a+b below
+
+
+num1 = 100
+num2 = 1000
+sum = solveMeFirst(num1,num2)
+print(sum)
